@@ -1,0 +1,64 @@
+/* Base */
+:root{color-scheme:light;--noite:#0f1b19;--folha:#2f4a3c;--petala:#f6e3d6;--laranja:#eb9a4c;--papel:#fff;--tinta:#1b2623;--suave:#4d5b56}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}p{margin:0 0 1em;max-width:62ch}img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+section,footer{padding:clamp(56px,8vw,104px) max(5vw,20px,calc((100vw - 1160px)/2))}
+.bt{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:30px;background:var(--laranja);color:#1c1208;font-weight:600;text-decoration:none}
+.bt:hover{background:#f4ab63}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Abertura */
+.topo{position:relative;background:var(--noite);color:#fbf3ec;min-height:min(780px,100svh);display:flex;flex-direction:column;padding:0;overflow:hidden}
+.flor{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 45%}
+.topo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0f1b19 40px,#0f1b1900 170px),linear-gradient(90deg,#0f1b19 8%,#0f1b19d9 34%,#0f1b1900 66%)}
+.topo>nav,.topo>div{position:relative;z-index:1;padding-inline:max(5vw,20px,calc((100vw - 1160px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;padding-block:22px}
+nav b{font:500 23px/1.2 Newsreader,Georgia,serif;margin-right:auto}nav a{text-decoration:none;font-size:16px;padding:10px 0}nav a:hover{text-decoration:underline}
+.topo>div{margin-block:auto;padding-block:40px 72px}
+h1{font-size:clamp(40px,5.6vw,68px);max-width:11ch;line-height:1.04}
+.topo p{font-size:19px;max-width:34ch;margin:22px 0 30px}
+.topo small{display:block;margin-top:22px;font-size:15px;color:#e6d6ca}
+@media(max-width:760px){
+.topo{min-height:0}.flor{position:relative;order:3;height:74vw;max-height:420px;object-position:64% 40%}
+.topo::after{background:linear-gradient(#0f1b19,#0f1b1900 22%);top:auto;height:min(74vw,420px)}
+nav b{width:100%}nav{gap:0 20px}nav a{font-size:15px}.topo>div{padding-block:26px 30px}}
+
+/* Sobre mim */
+#sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,84px);align-items:center}
+#sobre img{width:100%;aspect-ratio:1/1.06;object-fit:cover;object-position:50% 0;border-radius:6px 6px 160px 6px}
+#sobre h2{margin-bottom:22px}#sobre p:first-of-type{font-size:20px}
+@media(max-width:760px){#sobre{grid-template-columns:minmax(0,1fr)}#sobre img{max-width:420px}}
+
+/* Atendimento */
+#atendimento{background:var(--petala)}#atendimento>p{font-size:19px;margin:18px 0 44px}
+#atendimento ol{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,56px)}
+#atendimento li{border-top:2px solid var(--folha);padding-top:20px}#atendimento li p{margin:10px 0 0}
+#atendimento dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(28px,4vw,56px);margin:0 0 40px}
+dt{font-size:15px;color:var(--suave)}dd{margin:2px 0 0;font:400 clamp(24px,2.6vw,30px)/1.2 Newsreader,Georgia,serif}
+@media(max-width:760px){#atendimento ol{grid-template-columns:minmax(0,1fr)}#atendimento dl{grid-template-columns:minmax(0,1fr)}}
+
+/* Artigo e Lattes */
+#artigo{background:var(--folha);color:#fdf6f0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px clamp(36px,6vw,88px)}
+#artigo h2{margin-bottom:26px}#artigo h3{font-size:clamp(25px,2.8vw,32px);line-height:1.2;margin-bottom:14px}
+.aut{color:#e3d8cd;font-size:16px}#artigo details{border-top:1px solid #ffffff55;margin-top:24px}#artigo summary{padding:16px 0;cursor:pointer;font-weight:600}
+#lattes{border-left:1px solid #ffffff55;padding-left:clamp(24px,3vw,44px)}#lattes h2{font-size:32px}#lattes ul{list-style:none;padding:0;margin:0 0 28px}#lattes li{padding:12px 0;border-bottom:1px solid #ffffff33}
+@media(max-width:860px){#artigo{grid-template-columns:minmax(0,1fr)}#lattes{border-left:0;border-top:1px solid #ffffff55;padding:40px 0 0}}
+
+/* Perguntas frequentes */
+#duvidas{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(32px,6vw,84px)}
+#duvidas details{border-bottom:1px solid #1b262333}#duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:400 22px/1.3 Newsreader,Georgia,serif}
+#duvidas summary::-webkit-details-marker{display:none}#duvidas summary::after{content:"+";font:400 26px/1 Figtree,sans-serif;color:var(--folha)}#duvidas [open] summary::after{content:"–"}
+#duvidas details p:last-child{padding-bottom:12px}@media(max-width:860px){#duvidas{grid-template-columns:minmax(0,1fr)}}
+
+/* Contato e rodapé */
+#contato{background:var(--laranja);color:#1c1208;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(36px,6vw,88px);align-items:start}
+#contato h2{font-size:clamp(36px,5vw,56px);margin-bottom:16px}#contato>div p{font-size:18px}#contato>div p a{overflow-wrap:anywhere}
+form{background:#fff;color:var(--tinta);border-radius:6px 6px 60px 6px;padding:clamp(22px,3vw,38px);display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:18px}
+label{font-weight:500;font-size:16px}label.l{grid-column:1/-1}input,textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;font:16px/1.5 Figtree,system-ui,sans-serif;color:inherit;background:#fff;border:1px solid #7b8782;border-radius:6px}
+form>div{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}form button{border:0;cursor:pointer;font:600 17px Figtree,system-ui,sans-serif}form .bt{background:var(--noite);color:#fff}form .bt:hover{background:var(--folha)}
+form .sec{background:none;color:var(--tinta);min-height:52px;padding:0 8px;text-decoration:underline;text-underline-offset:4px}#aviso{grid-column:1/-1;margin:0;font-size:16px;color:var(--suave)}
+@media(max-width:860px){#contato{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--noite);color:#e9ddd3;padding-block:44px;font-size:15px}footer p{max-width:80ch}footer p:last-child{margin:0;color:#c3b9b0}
