@@ -1,23 +1,26 @@
-# Landing Page | Beatriz Pimentel
+# Psicóloga Beatriz Pimentel
 
-Esta landing page foi desenvolvida para apresentar o trabalho da psicologa Beatriz Pimentel, com foco em uma navegacao simples, acolhedora e objetiva. A pagina foi estruturada para guiar a pessoa visitante pelas principais secoes do atendimento: introducao, sobre mim, servicos, perguntas frequentes e contato.
+Site institucional desenvolvido para a psicóloga
+Beatriz Santana Pimentel.
 
-O objetivo principal do projeto e facilitar o primeiro contato com pacientes, oferecendo uma experiencia clara em desktop e mobile, com menu por ancoras e acesso rapido ao WhatsApp.
+## Tecnologias
 
-## Print do site
+- HTML5
+- CSS3
+- JavaScript
 
-![Print da landing page da Beatriz Pimentel](prints/image.png)
+## Estrutura
 
-## Tecnologias utilizadas
+- `css/`: estilos do site.
+- `img/`: imagens utilizadas.
+- `js/`: funcionalidades JavaScript.
+- `index.html`: página principal.
 
-- React 18
-- Webpack 5
-- Babel
-- CSS
-- HtmlWebpackPlugin e MiniCssExtractPlugin
+## Execução local
 
-## Ganhos de performance
+Abra o arquivo `index.html` no navegador ou utilize
+a extensão Live Server do VS Code.
 
-- Imagens nao criticas com `loading="lazy"` e `decoding="async"`, reduzindo custo de carregamento inicial.
-- Build com separacao de chunks (`main` e `vendors`) e nomes de arquivos consistentes, evitando conflitos e melhorando cache.
-- Navegacao por ancoras nativa com ajuste de `scroll-margin-top`, reduzindo scripts de rolagem desnecessarios e deixando a experiencia mais estavel.
+## Deploy
+
+O site é hospedado na Vercel.
